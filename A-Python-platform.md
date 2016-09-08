@@ -1,6 +1,4 @@
-## A Python platform
-
-_(Moving to **Python**; used to be ColdFusion)_
+## _(Moving to Python; used to be ColdFusion)_
 
 :blue_book:  **http://www.appsdev.is.ed.ac.uk/blog/?p=875**
 
