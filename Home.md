@@ -1,5 +1,3 @@
-## **https://github.com/png1/WebAppDev/wiki**
-
 - A wiki of notes, focussing on **Python** and **Javascript** for **database/web** applications...
 
 ## Keywords
