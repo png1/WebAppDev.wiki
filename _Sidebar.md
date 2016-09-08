@@ -1,1 +1,1 @@
-:mag: [**Search** wiki](https://github.com/png1/WebAppDev/search?type=Wikis)
+[:mag: **Search** wiki](https://github.com/png1/WebAppDev/search?type=Wikis)
