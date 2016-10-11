@@ -12,7 +12,7 @@
 
 :blue_book: **http://php.net/eol.php**
 
-#### Migrating from _5.4_ to _5.5_
+#### _Migrating_ from _5.4_ to _5.5_
 http://php.net/migration55
 - **_Backward Incompatible_** Changes: http://php.net/manual/en/migration55.incompatible.php
     - ``pack()`` and ``unpack()`` changes
@@ -21,7 +21,7 @@ http://php.net/migration55
     - Some ``mcrypt`` functions
     - etc.
 
-#### Migrating from _5.5_ to _5.6_
+#### _Migrating_ from _5.5_ to _5.6_
 
 http://php.net/migration56
 
