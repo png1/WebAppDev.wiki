@@ -9,6 +9,7 @@
 | **``js``** **``javascript``** | ``node`` | ``lodash`` ``jquery`` [``angular``] ... |
 | ``CSS`` | | ``bootstrap`` |
 | | | ``JSON`` ``CSV`` ``XML`` |
-
+| | | |
+| [**``php``**](https://github.com/png1/WebAppDev/search?type=Wikis&q=php) | | |
 
 ## :mag: [**Search** wiki](https://github.com/png1/WebAppDev/search?type=Wikis)
