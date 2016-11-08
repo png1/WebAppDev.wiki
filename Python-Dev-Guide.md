@@ -1,6 +1,4 @@
-## Dev Guide
-
-- https://docs.python.org/devguide
+## https://docs.python.org/devguide
 
 ----
 
