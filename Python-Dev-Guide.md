@@ -4,7 +4,7 @@
 
 #### [Branch Status](https://docs.python.org/devguide/#branchstatus)
 
-| Branch | Schedule | Status | First release | End-of-life | Comment |
+| Branch | Schedule | Status | First release | End-of-life (EOL) | Comment |
 | --- | --- | --- | --- | --- | --- |
 | 3.6 | PEP 494 | bugfix | 2016-12-16 | 2021-12-16 | For the beta and rc phases of the future 3.6.0, then maintenance for 3.6.x |
 | **3.5** | PEP 478 | bugfix | 2015-09-13 | **2020-09**-13 | |
