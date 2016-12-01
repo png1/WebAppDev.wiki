@@ -50,7 +50,7 @@
 
 :mag: ``phpMyAdmin requirements``
 
-https://docs.phpmyadmin.net/en/latest/require.html
+- https://docs.phpmyadmin.net/en/latest/require.html
 > You need **PHP** **5.5**.0 or newer
 
 Also:
