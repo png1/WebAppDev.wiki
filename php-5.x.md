@@ -1,4 +1,4 @@
-## App **Frameworks**
+## **App-Dev** Frameworks
 
 #### Symfony
 
@@ -25,7 +25,7 @@
 - v3: http://book.cakephp.org/3.0/en/installation.html
 > **PHP** **5.5**.9 or greater (including PHP 7)
 
-## CMSes (**Content Management** Systems)
+## CMSes (**Content-Management** Systems)
 
 #### Drupal
 
